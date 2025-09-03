@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./src", // Adjust if your components are not in 'src'
+        "paths": {
+            "*": ["*", "./src/*"]
+        },
+        "jsx": "react"
+    },
+    "include": ["src"]
+}
